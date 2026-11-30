@@ -294,6 +294,7 @@ ellipse(546, 556, 9, 6, [30, 20, 16], 0.9);
 // Open smiling mouth with tongue.
 ellipse(512, 628, 80, 50, MOUTH, 1);
 ellipse(512, 642, 50, 38, TONGUE, 1);
+ellipse(498, 632, 12, 7, WHITE, 0.55, 1.2, -20);
 ellipse(512, 660, 34, 20, TONGUE_DARK, 0.8);
 thickLine(512, 628, 512, 664, 3, [190, 90, 110], 0.7);
 // Smile creases from nose to mouth corners.
